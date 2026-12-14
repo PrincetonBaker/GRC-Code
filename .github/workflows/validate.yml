@@ -18,7 +18,13 @@ jobs:
     name: Rego, Python, Go, Linux, Windows (pwsh on Linux)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out (this repo uses SHA-256 objects, which actions/checkout can't fetch)
+        shell: bash
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          git fetch -q --depth 1 origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -51,7 +57,13 @@ jobs:
     name: Mac profiles and checks
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out (this repo uses SHA-256 objects, which actions/checkout can't fetch)
+        shell: bash
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          git fetch -q --depth 1 origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -66,7 +78,13 @@ jobs:
     name: Windows settings, PSScriptAnalyzer and Pester
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out (this repo uses SHA-256 objects, which actions/checkout can't fetch)
+        shell: bash
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          git fetch -q --depth 1 origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
