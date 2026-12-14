@@ -1,7 +1,7 @@
 # Python tools for the data scripts and the harness (pinned to what was tested).
 PyYAML==6.0.4
 jsonschema==4.26.0
-pytest==9.2.0
+pytest==8.3.5  # checkov needs packaging<24, which pytest 9 rules out
 ruff==0.17.7
 bandit==1.9.4
 boto3==1.35.49
