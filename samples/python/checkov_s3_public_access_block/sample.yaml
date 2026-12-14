@@ -1,0 +1,11 @@
+id: python-checkov-s3-public-access-block
+output_type: python
+controls: [AC-3, SC-7]
+resource: aws_s3_bucket_public_access_block
+source: golden
+instruction: >-
+  Write a Checkov custom check in Python that enforces NIST 800-53 AC-3 and SC-7:
+  every aws_s3_bucket_public_access_block must set block_public_acls,
+  block_public_policy, ignore_public_acls and restrict_public_buckets to true.
+  Include pytest tests.
+expect: pass

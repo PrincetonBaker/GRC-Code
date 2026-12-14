@@ -1,0 +1,90 @@
+# Public sources for GRC-Coder training, retrieval and validation.
+# scripts/pull_sources.py clones each repo (shallow, sparse), records the exact
+# commit, copies its license file and checks the license matches `license`.
+# `use` says what the source may be used for. Never add a source here without
+# reading its license first.
+
+sources:
+  - id: oscal-content
+    repo: https://github.com/usnistgov/oscal-content
+    ref: main
+    paths:
+      - nist.gov/SP800-53/rev5/json
+      - nist.gov/SP800-171/rev3/json
+    license_file: LICENSE.md
+    license: CC0-1.0          # US government work, public domain in the US + CC0 worldwide
+    license_markers: ["public domain", "CC0 1.0"]
+    use: [training, retrieval]
+
+  - id: macos-security        # NIST macOS Security Compliance Project (mSCP)
+    repo: https://github.com/usnistgov/macos_security
+    ref: main
+    paths:
+      - src/mscp/data/rules       # top-level rules/ and baselines/ are symlinks to these
+      - src/mscp/data/baselines
+    license_file: LICENSE.md
+    license: CC-BY-4.0
+    # Apple "Vendor Description content" is NOT under CC BY 4.0. The extractor
+    # drops any field marked as Apple vendor text; give NIST credit on publish.
+    license_markers: ["Creative Commons", "Attribution 4.0"]
+    use: [training, retrieval]
+
+  - id: complianceascode
+    repo: https://github.com/ComplianceAsCode/content
+    ref: master
+    paths:
+      - linux_os/guide/system/accounts
+      - linux_os/guide/services/ssh
+      - linux_os/guide/system/logging
+      - linux_os/guide/system/permissions
+      - linux_os/guide/system/network
+      - linux_os/guide/system/auditing
+      - linux_os/guide/system/software
+      - linux_os/guide/system/bootloader-grub2
+      - controls
+    license_file: LICENSE
+    license: BSD-3-Clause
+    license_markers: ["Redistribution and use in source and binary forms", "Neither the name"]
+    use: [training, retrieval]
+
+  - id: trivy-checks
+    repo: https://github.com/aquasecurity/trivy-checks
+    ref: main
+    paths:
+      - checks/cloud/aws
+    license_file: LICENSE
+    license: MIT
+    license_markers: ["Permission is hereby granted, free of charge"]
+    use: [training]
+
+  - id: kics
+    repo: https://github.com/Checkmarx/kics
+    ref: master
+    paths:
+      - assets/queries/terraform/aws
+    license_file: LICENSE
+    license: Apache-2.0
+    license_markers: ["Apache License", "Version 2.0"]
+    use: [training]
+
+  - id: checkov
+    repo: https://github.com/bridgecrewio/checkov
+    ref: main
+    paths:
+      - checkov/terraform/checks/resource/aws
+    license_file: LICENSE
+    license: Apache-2.0
+    license_markers: ["Apache License", "Version 2.0"]
+    use: [training]
+
+# Kept out of training on purpose (license does not allow it). Listed so nobody
+# adds them by accident. Map to these by control ID only, never copy their text.
+excluded:
+  - name: Secure Controls Framework (SCF)
+    reason: CC BY-ND 4.0 and its terms bar AI-made derivatives
+  - name: CIS Controls and Benchmarks
+    reason: restrictive license, text not redistributable
+  - name: ISO/IEC 27001
+    reason: copyrighted standard text
+  - name: AICPA SOC 2 Trust Services Criteria
+    reason: copyrighted criteria text

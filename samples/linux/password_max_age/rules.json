@@ -1,0 +1,12 @@
+{
+  "Rules": [
+    {
+      "SettingName": "PassMaxDays",
+      "Operator": "LessEquals",
+      "DataType": "Int64",
+      "Operand": 365,
+      "RemediationStrings": [{"Language": "en_US", "Title": "Passwords never expire",
+        "Description": "PASS_MAX_DAYS in /etc/login.defs must be 365 or less. Run the IA-5(1) fix script as root."}]
+    }
+  ]
+}

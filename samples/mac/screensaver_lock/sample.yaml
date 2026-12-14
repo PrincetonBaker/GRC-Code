@@ -1,0 +1,10 @@
+id: mac-screensaver-lock
+output_type: mac
+controls: [AC-11, AC-11(1)]
+platforms: [macos]
+source: golden
+instruction: >-
+  Write a macOS configuration profile for NIST 800-53 AC-11 that starts the
+  screen saver after 15 minutes idle and requires a password right away to
+  unlock, plus a check script and Intune-style rules that confirm it.
+expect: pass

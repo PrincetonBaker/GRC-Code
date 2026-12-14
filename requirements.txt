@@ -1,0 +1,9 @@
+# Python tools for the data scripts and the harness (pinned to what was tested).
+PyYAML==6.0.4
+jsonschema==4.26.0
+pytest==9.2.0
+ruff==0.17.7
+bandit==1.9.4
+boto3==1.35.49
+moto==5.2.7
+checkov==3.4.15

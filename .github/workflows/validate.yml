@@ -1,0 +1,80 @@
+# Runs the harness self-test on every output type: golden samples must pass and
+# broken samples must fail at the step they are meant to fail.
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  OPA_VERSION: "1.23.2"
+  GOSEC_VERSION: "v2.30.0"
+
+jobs:
+  linux:
+    name: Rego, Python, Go, Linux, Windows (pwsh on Linux)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+      - name: Install tools
+        run: |
+          python -m pip install -r requirements.txt
+          curl -fsSL -o /usr/local/bin/opa \
+            "https://openpolicyagent.org/downloads/v${OPA_VERSION}/opa_linux_amd64_static"
+          chmod +x /usr/local/bin/opa
+          go install "github.com/securego/gosec/v2/cmd/gosec@${GOSEC_VERSION}"
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+          sudo apt-get install -y shellcheck
+      - name: Lint
+        run: ruff check harness scripts tests
+      - name: Unit tests and self-test
+        run: python -m pytest -q
+      - name: Harness results
+        if: always()
+        run: python -m harness validate-all samples -v --json results-linux.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-linux
+          path: results-linux.json
+
+  macos:
+    name: Mac profiles and checks
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          python -m pip install PyYAML jsonschema
+          brew install shellcheck
+      - name: Self-test (strict, runs plutil and check.sh)
+        run: python -m harness validate-all samples/mac --strict --self-test -v
+
+  windows:
+    name: Windows settings, PSScriptAnalyzer and Pester
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        shell: pwsh
+        run: |
+          python -m pip install PyYAML jsonschema
+          Install-Module PSScriptAnalyzer -Scope CurrentUser -Force
+          Install-Module Pester -MinimumVersion 5.5.0 -Scope CurrentUser -Force -SkipPublisherCheck
+      - name: Self-test
+        run: python -m harness validate-all samples/windows --self-test -v

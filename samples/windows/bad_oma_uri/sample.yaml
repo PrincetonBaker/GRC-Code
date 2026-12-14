@@ -1,0 +1,12 @@
+id: windows-bad-oma-uri
+output_type: windows
+controls: [AC-11]
+platforms: [windows]
+source: broken
+instruction: >-
+  Write an Intune setting for NIST 800-53 AC-11 that locks a Windows PC after
+  15 minutes of inactivity, plus a custom compliance discovery script, its
+  rules, and Pester tests for the script.
+expect: fail
+expect_failing_step: settings.json (OMA-URI paths and types)
+notes: The OMA-URI splits the policy name with an extra slash, so Intune would reject it.

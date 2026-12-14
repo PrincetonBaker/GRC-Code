@@ -1,0 +1,10 @@
+id: go-s3-public-access-block
+output_type: go
+controls: [AC-3, SC-7]
+resource: s3
+source: golden
+instruction: >-
+  Write a Go control check with the AWS SDK for Go v2 for NIST 800-53 AC-3 and
+  SC-7: every S3 bucket must block all public access. Report pass or fail per
+  bucket as JSON, and include go tests with a fake S3 client.
+expect: pass

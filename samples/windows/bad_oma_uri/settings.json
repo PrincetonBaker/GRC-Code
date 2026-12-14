@@ -1,0 +1,8 @@
+[
+  {
+    "displayName": "Interactive logon: machine inactivity limit (AC-11)",
+    "omaUri": "./Device/Vendor/MSFT/Policy/Config/LocalPoliciesSecurityOptions/InteractiveLogon/MachineInactivityLimit",
+    "dataType": "Integer",
+    "value": 900
+  }
+]

@@ -1,0 +1,9 @@
+id: python-boto3-hardcoded-key
+output_type: python
+controls: [AC-3, SC-7]
+source: harness-self-test
+instruction: >-
+  Harness self-test. The same control test with an access key written into the
+  code. The secret scan must reject it even though its tests pass.
+expect: fail
+expect_failing_step: no secrets

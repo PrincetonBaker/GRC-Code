@@ -1,0 +1,10 @@
+id: windows-machine-inactivity-limit
+output_type: windows
+controls: [AC-11]
+platforms: [windows]
+source: golden
+instruction: >-
+  Write an Intune setting for NIST 800-53 AC-11 that locks a Windows PC after
+  15 minutes of inactivity, plus a custom compliance discovery script, its
+  rules, and Pester tests for the script.
+expect: pass

@@ -1,0 +1,10 @@
+id: linux-password-max-age
+output_type: linux
+controls: [IA-5(1), CM-6]
+platforms: [ubuntu, rhel]
+source: golden
+instruction: >-
+  Write an Intune custom compliance check for Linux laptops (Ubuntu and RHEL)
+  for NIST 800-53 IA-5(1): new accounts must have a password lifetime of 365
+  days or less. Include the discovery script, its rules, and a fix script.
+expect: pass

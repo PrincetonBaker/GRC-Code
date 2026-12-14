@@ -1,0 +1,20 @@
+{
+  "Rules": [
+    {
+      "SettingName": "InactivityTimeoutSeconds",
+      "Operator": "LessEquals",
+      "DataType": "Int64",
+      "Operand": 900,
+      "RemediationStrings": [{"Language": "en_US", "Title": "Screen lock takes too long",
+        "Description": "Windows must lock after 15 minutes of inactivity or less. Assign the AC-11 device configuration profile."}]
+    },
+    {
+      "SettingName": "InactivityLockEnabled",
+      "Operator": "IsEquals",
+      "DataType": "Boolean",
+      "Operand": true,
+      "RemediationStrings": [{"Language": "en_US", "Title": "No inactivity lock",
+        "Description": "The machine inactivity limit is not set on this PC."}]
+    }
+  ]
+}

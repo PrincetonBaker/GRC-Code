@@ -1,0 +1,11 @@
+# Pulled sources and generated data are rebuilt by the scripts.
+data/raw/
+data/interim/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+results*.json

@@ -1,0 +1,10 @@
+id: python-boto3-s3-public-access-block
+output_type: python
+controls: [AC-3, SC-7]
+resource: s3
+source: golden
+instruction: >-
+  Write a boto3 control test for NIST 800-53 AC-3 and SC-7 that checks every S3
+  bucket in an AWS account blocks all public access, and saves the results as
+  JSON evidence. Include pytest tests that use moto.
+expect: pass

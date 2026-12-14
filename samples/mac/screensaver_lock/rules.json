@@ -1,0 +1,28 @@
+{
+  "Rules": [
+    {
+      "SettingName": "ScreenSaverIdleSeconds",
+      "Operator": "LessEquals",
+      "DataType": "Int64",
+      "Operand": 900,
+      "RemediationStrings": [{"Language": "en_US", "Title": "Screen saver starts too late",
+        "Description": "The screen saver must start after 15 minutes idle or less. Install the AC-11 profile."}]
+    },
+    {
+      "SettingName": "AskForPassword",
+      "Operator": "IsEquals",
+      "DataType": "Boolean",
+      "Operand": true,
+      "RemediationStrings": [{"Language": "en_US", "Title": "No password to unlock",
+        "Description": "A password must be required to leave the screen saver."}]
+    },
+    {
+      "SettingName": "AskForPasswordDelaySeconds",
+      "Operator": "IsEquals",
+      "DataType": "Int64",
+      "Operand": 0,
+      "RemediationStrings": [{"Language": "en_US", "Title": "Password delay is too long",
+        "Description": "The password must be required as soon as the screen saver starts."}]
+    }
+  ]
+}

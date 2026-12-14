@@ -1,0 +1,11 @@
+id: rego-s3-public-access-block
+output_type: rego
+controls: [AC-3, SC-7]
+resource: aws_s3_bucket_public_access_block
+source: golden
+instruction: >-
+  Write an OPA Rego policy for Terraform plans that enforces NIST 800-53 AC-3 and
+  SC-7 for Amazon S3: every aws_s3_bucket_public_access_block being created or
+  updated must set block_public_acls, block_public_policy, ignore_public_acls and
+  restrict_public_buckets to true. Include opa tests.
+expect: pass

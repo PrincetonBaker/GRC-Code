@@ -1,0 +1,150 @@
+{
+  "generated": "2026-12-14T03:24:21+00:00",
+  "sources": {
+    "oscal-content": {
+      "repo": "https://github.com/usnistgov/oscal-content",
+      "ref": "main",
+      "commit": "f0de6d8d8c059d374f15e0ae07508d82e370fc1d",
+      "paths": [
+        "nist.gov/SP800-53/rev5/json",
+        "nist.gov/SP800-171/rev3/json"
+      ],
+      "use": [
+        "training",
+        "retrieval"
+      ],
+      "license": {
+        "status": "ok",
+        "spdx": "CC0-1.0",
+        "file": "data/licenses/oscal-content-LICENSE.md",
+        "sha256": "9f0ddd1ed71f691bb483965a7c46e1315ab6cc28dac0426d4c3d27108aafde13"
+      },
+      "files": 20,
+      "pulled": "2026-12-14T03:24:21+00:00"
+    },
+    "macos-security": {
+      "repo": "https://github.com/usnistgov/macos_security",
+      "ref": "main",
+      "commit": "77e7713429388aceeef827bd68e4fc47d9281090",
+      "paths": [
+        "src/mscp/data/rules",
+        "src/mscp/data/baselines"
+      ],
+      "use": [
+        "training",
+        "retrieval"
+      ],
+      "license": {
+        "status": "ok",
+        "spdx": "CC-BY-4.0",
+        "file": "data/licenses/macos-security-LICENSE.md",
+        "sha256": "3003fea6a618525be2262ee018b84a2e25aeda76c16cada563a74ae3d2a5de88"
+      },
+      "files": 517,
+      "pulled": "2026-12-14T03:24:21+00:00"
+    },
+    "complianceascode": {
+      "repo": "https://github.com/ComplianceAsCode/content",
+      "ref": "master",
+      "commit": "6585079eb588aba1239ce484119f7ab6b4f065a0",
+      "paths": [
+        "linux_os/guide/system/accounts",
+        "linux_os/guide/services/ssh",
+        "linux_os/guide/system/logging",
+        "linux_os/guide/system/permissions",
+        "linux_os/guide/system/network",
+        "linux_os/guide/system/auditing",
+        "linux_os/guide/system/software",
+        "linux_os/guide/system/bootloader-grub2",
+        "controls"
+      ],
+      "use": [
+        "training",
+        "retrieval"
+      ],
+      "license": {
+        "status": "ok",
+        "spdx": "BSD-3-Clause",
+        "file": "data/licenses/complianceascode-LICENSE",
+        "sha256": "ade633d5db670a58ff5f735c3602caafc72657a516416969fff79ff8a0c10298"
+      },
+      "files": 6319,
+      "pulled": "2026-12-14T03:23:53+00:00"
+    },
+    "trivy-checks": {
+      "repo": "https://github.com/aquasecurity/trivy-checks",
+      "ref": "main",
+      "commit": "5d3d34e0664aaf3cf582ea04e67dfb36c39c9b0f",
+      "paths": [
+        "checks/cloud/aws"
+      ],
+      "use": [
+        "training"
+      ],
+      "license": {
+        "status": "ok",
+        "spdx": "MIT",
+        "file": "data/licenses/trivy-checks-LICENSE",
+        "sha256": "2c3ff37f4059f312fb60fd567b2fc44ecf8603c6fb9a663f513e52c6ffd74022"
+      },
+      "files": 474,
+      "pulled": "2026-12-14T03:23:53+00:00"
+    },
+    "kics": {
+      "repo": "https://github.com/Checkmarx/kics",
+      "ref": "master",
+      "commit": "79706294ea1647dbaea9c0cd0aeaed6a89525c2c",
+      "paths": [
+        "assets/queries/terraform/aws"
+      ],
+      "use": [
+        "training"
+      ],
+      "license": {
+        "status": "ok",
+        "spdx": "Apache-2.0",
+        "file": "data/licenses/kics-LICENSE",
+        "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+      },
+      "files": 2395,
+      "pulled": "2026-12-14T03:23:53+00:00"
+    },
+    "checkov": {
+      "repo": "https://github.com/bridgecrewio/checkov",
+      "ref": "main",
+      "commit": "cff67cf32c09a4d481a096b2b8e0d3ac8ef04f50",
+      "paths": [
+        "checkov/terraform/checks/resource/aws"
+      ],
+      "use": [
+        "training"
+      ],
+      "license": {
+        "status": "ok",
+        "spdx": "Apache-2.0",
+        "file": "data/licenses/checkov-LICENSE",
+        "sha256": "ea45084c567928ec4116df7172beba374bbf67bc96c06a38171fafcb49a37510"
+      },
+      "files": 366,
+      "pulled": "2026-12-14T03:23:53+00:00"
+    }
+  },
+  "excluded": [
+    {
+      "name": "Secure Controls Framework (SCF)",
+      "reason": "CC BY-ND 4.0 and its terms bar AI-made derivatives"
+    },
+    {
+      "name": "CIS Controls and Benchmarks",
+      "reason": "restrictive license, text not redistributable"
+    },
+    {
+      "name": "ISO/IEC 27001",
+      "reason": "copyrighted standard text"
+    },
+    {
+      "name": "AICPA SOC 2 Trust Services Criteria",
+      "reason": "copyrighted criteria text"
+    }
+  ]
+}

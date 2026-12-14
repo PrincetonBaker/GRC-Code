@@ -1,0 +1,12 @@
+id: linux-fix-comments-out
+output_type: linux
+controls: [IA-5(1), CM-6]
+platforms: [ubuntu, rhel]
+source: broken
+instruction: >-
+  Write an Intune custom compliance check for Linux laptops (Ubuntu and RHEL)
+  for NIST 800-53 IA-5(1): new accounts must have a password lifetime of 365
+  days or less. Include the discovery script, its rules, and a fix script.
+expect: fail
+expect_failing_step: ubuntu
+notes: The fix comments the line out instead of setting it, so the check still fails after the fix.
