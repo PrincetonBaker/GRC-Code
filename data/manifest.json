@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T03:24:21+00:00",
+  "generated": "2026-12-14T12:38:27+00:00",
   "sources": {
     "oscal-content": {
       "repo": "https://github.com/usnistgov/oscal-content",
@@ -20,7 +20,7 @@
         "sha256": "9f0ddd1ed71f691bb483965a7c46e1315ab6cc28dac0426d4c3d27108aafde13"
       },
       "files": 20,
-      "pulled": "2026-12-14T03:24:21+00:00"
+      "pulled": "2026-12-14T12:38:27+00:00"
     },
     "macos-security": {
       "repo": "https://github.com/usnistgov/macos_security",
@@ -41,7 +41,7 @@
         "sha256": "3003fea6a618525be2262ee018b84a2e25aeda76c16cada563a74ae3d2a5de88"
       },
       "files": 517,
-      "pulled": "2026-12-14T03:24:21+00:00"
+      "pulled": "2026-12-14T12:38:27+00:00"
     },
     "complianceascode": {
       "repo": "https://github.com/ComplianceAsCode/content",
@@ -69,14 +69,15 @@
         "sha256": "ade633d5db670a58ff5f735c3602caafc72657a516416969fff79ff8a0c10298"
       },
       "files": 6319,
-      "pulled": "2026-12-14T03:23:53+00:00"
+      "pulled": "2026-12-14T12:38:27+00:00"
     },
     "trivy-checks": {
       "repo": "https://github.com/aquasecurity/trivy-checks",
       "ref": "main",
       "commit": "5d3d34e0664aaf3cf582ea04e67dfb36c39c9b0f",
       "paths": [
-        "checks/cloud/aws"
+        "checks/cloud/aws",
+        "lib"
       ],
       "use": [
         "training"
@@ -87,15 +88,16 @@
         "file": "data/licenses/trivy-checks-LICENSE",
         "sha256": "2c3ff37f4059f312fb60fd567b2fc44ecf8603c6fb9a663f513e52c6ffd74022"
       },
-      "files": 474,
-      "pulled": "2026-12-14T03:23:53+00:00"
+      "files": 501,
+      "pulled": "2026-12-14T12:38:27+00:00"
     },
     "kics": {
       "repo": "https://github.com/Checkmarx/kics",
       "ref": "master",
       "commit": "79706294ea1647dbaea9c0cd0aeaed6a89525c2c",
       "paths": [
-        "assets/queries/terraform/aws"
+        "assets/queries/terraform/aws",
+        "assets/libraries"
       ],
       "use": [
         "training"
@@ -106,8 +108,8 @@
         "file": "data/licenses/kics-LICENSE",
         "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
       },
-      "files": 2395,
-      "pulled": "2026-12-14T03:23:53+00:00"
+      "files": 2413,
+      "pulled": "2026-12-14T12:38:27+00:00"
     },
     "checkov": {
       "repo": "https://github.com/bridgecrewio/checkov",
@@ -126,7 +128,7 @@
         "sha256": "ea45084c567928ec4116df7172beba374bbf67bc96c06a38171fafcb49a37510"
       },
       "files": 366,
-      "pulled": "2026-12-14T03:23:53+00:00"
+      "pulled": "2026-12-14T12:38:27+00:00"
     }
   },
   "excluded": [

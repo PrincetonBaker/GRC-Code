@@ -1,0 +1,3271 @@
+{
+ "summary": {
+  "trivy": {
+   "total": 175,
+   "kept": 155,
+   "dropped": {
+    "deprecated upstream": 2,
+    "no test file": 18
+   }
+  },
+  "kics": {
+   "total": 340,
+   "kept": 336,
+   "dropped": {
+    "findings differ from expected (N missing, N extra)": 3,
+    "N findings in negative files": 1
+   }
+  }
+ },
+ "trivy": [
+  {
+   "path": "checks/cloud/aws/accessanalyzer/enable_access_analyzer.rego",
+   "status": "dropped",
+   "reason": "deprecated upstream"
+  },
+  {
+   "path": "checks/cloud/aws/apigateway/enable_access_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/apigateway/enable_cache.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/apigateway/enable_cache_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/apigateway/enable_tracing.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/apigateway/no_public_access.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/apigateway/use_secure_tls_policy.rego",
+   "status": "kept",
+   "tests": 8
+  },
+  {
+   "path": "checks/cloud/aws/athena/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/athena/no_encryption_override.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudfront/enable_logging.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/cloudfront/enable_waf.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudfront/enforce_https.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/cloudfront/use_secure_tls_policy.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/cloudtrail/enable_all_regions.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudtrail/enable_log_validation.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudtrail/encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudtrail/ensure_cloudwatch_integration.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudtrail/no_public_log_access.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudtrail/require_bucket_access_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/log_group_customer_key.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_cloudtrail_change_alarm.rego",
+   "status": "kept",
+   "tests": 6
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_cmk_disabled_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_config_configuration_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_console_login_failure_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_iam_policy_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_nacl_change_alarm.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_network_gateway_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_non_mfa_login_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_org_changes_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_root_user_usage_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_route_table_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_s3_bucket_policy_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_security_group_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_unauthorised_api_call_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/cloudwatch/require_vpc_change_alarm.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/codebuild/enable_encryption.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/config/aggregate_all_regions.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/documentdb/enable_log_export.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/documentdb/enable_storage_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/documentdb/encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/dynamodb/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/dynamodb/enable_recovery.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/dynamodb/table_customer_key.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/ec2/add_description_to_security_group.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/ec2/add_description_to_security_group_rule.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/as_enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/ec2/as_enforce_http_token_imds.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/ec2/as_no_secrets_in_user_data.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 7
+  },
+  {
+   "path": "checks/cloud/aws/ec2/enable_volume_encryption.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/ec2/encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/enforce_http_token_imds.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_default_vpc.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_excessive_port_access.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_public_egress_sgr.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_public_ingress_acl.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_public_ingress_sgr.rego",
+   "status": "kept",
+   "tests": 8
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_public_ip.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_public_ip_subnet.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_secrets_in_user_data.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/no_sensitive_info.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/require_vpc_flow_logs_for_all_vpcs.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ec2/restrict_all_in_default_sg.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/ec2/specify_ami_owners.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/ecr/enable_image_scans.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ecr/enforce_immutable_repository.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ecr/no_public_access.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/ecr/repository_customer_key.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/ecs/enable_container_insight.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ecs/enable_in_transit_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ecs/no_plaintext_secrets.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/efs/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/eks/enable_control_plane_logging.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/eks/encrypt_secrets.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/eks/no_public_cluster_access.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/eks/no_public_cluster_access_to_cidr.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/elasticache/add_description_for_security_group.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticache/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticache/enable_backup_retention.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/elasticache/enable_in_transit_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticsearch/enable_domain_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticsearch/enable_domain_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticsearch/enable_in_transit_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticsearch/enforce_https.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/elasticsearch/use_secure_tls_policy.rego",
+   "status": "kept",
+   "tests": 6
+  },
+  {
+   "path": "checks/cloud/aws/elb/alb_not_public.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/elb/drop_invalid_headers.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/elb/http_not_used.rego",
+   "status": "kept",
+   "tests": 6
+  },
+  {
+   "path": "checks/cloud/aws/elb/use_secure_tls_policy.rego",
+   "status": "kept",
+   "tests": 8
+  },
+  {
+   "path": "checks/cloud/aws/emr/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/emr/enable_in_transit_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/emr/enable_local_disk_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/disable_unused_credentials.rego",
+   "status": "kept",
+   "tests": 7
+  },
+  {
+   "path": "checks/cloud/aws/iam/disable_unused_credentials_45.rego",
+   "status": "kept",
+   "tests": 6
+  },
+  {
+   "path": "checks/cloud/aws/iam/enforce_group_mfa.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/enforce_root_hardware_mfa.rego",
+   "status": "kept",
+   "tests": 6
+  },
+  {
+   "path": "checks/cloud/aws/iam/enforce_root_mfa.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/iam/enforce_user_mfa.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/iam/filter_iam_pass_role.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/iam/limit_root_account_usage.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/iam/limit_s3_full_access.rego",
+   "status": "kept",
+   "tests": 7
+  },
+  {
+   "path": "checks/cloud/aws/iam/limit_user_access_keys.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/iam/no_password_reuse.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/no_policy_wildcards.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/iam/no_root_access_keys.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/iam/no_user_attached_policies.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/remove_expired_certificates.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/require_lowercase_in_passwords.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/require_numbers_in_passwords.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/require_support_role.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/iam/require_symbols_in_passwords.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/require_uppercase_in_passwords.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/rotate_access_keys.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/set_max_password_age.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/set_minimum_password_length.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/iam/unauthorized_bucket_access.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/kinesis/enable_in_transit_encryption.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/kms/auto_rotate_keys.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/lambda/enable_tracing.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/lambda/restrict_source_arn.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/mq/enable_audit_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/mq/enable_general_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/mq/no_public_access.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/msk/enable_at_rest_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/msk/enable_in_transit_encryption.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/msk/enable_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/neptune/enable_log_export.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/neptune/enable_storage_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/neptune/encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/rds/disable_public_access.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/rds/enable_cluster_deletion_protection.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/rds/enable_deletion_protection.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/rds/enable_iam_auth.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/rds/enable_performance_insights.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/rds/encrypt_cluster_storage_data.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/rds/encrypt_instance_storage_data.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/rds/performance_insights_encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/rds/specify_backup_retention.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/redshift/add_description_to_security_group.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/redshift/encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/redshift/no_classic_resources.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/redshift/use_vpc.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/s3/block_public_acls.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/s3/block_public_policy.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/s3/dns_compliant_name.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/s3/enable_bucket_encryption.rego",
+   "status": "dropped",
+   "reason": "deprecated upstream"
+  },
+  {
+   "path": "checks/cloud/aws/s3/enable_logging.rego",
+   "status": "kept",
+   "tests": 6
+  },
+  {
+   "path": "checks/cloud/aws/s3/enable_object_read_logging.rego",
+   "status": "kept",
+   "tests": 7
+  },
+  {
+   "path": "checks/cloud/aws/s3/enable_object_write_logging.rego",
+   "status": "kept",
+   "tests": 7
+  },
+  {
+   "path": "checks/cloud/aws/s3/enable_versioning.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/s3/encryption_customer_key.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/s3/ignore_public_acls.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/s3/no_public_access_with_acl.rego",
+   "status": "kept",
+   "tests": 1
+  },
+  {
+   "path": "checks/cloud/aws/s3/no_public_buckets.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/s3/require_mfa_delete.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/s3/specify_public_access_block.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/api_use_secure_tls_policy.rego",
+   "status": "kept",
+   "tests": 5
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_api_access_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_api_cache_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_api_tracing.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_function_tracing.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_http_api_access_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_state_machine_logging.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_state_machine_tracing.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/enable_table_encryption.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/sam/no_function_policy_wildcards.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/sam/no_state_machine_policy_wildcards.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/sns/enable_topic_encryption.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/sns/topic_encryption_with_cmk.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/sqs/enable_queue_encryption.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/sqs/no_wildcards_in_policy_documents.rego",
+   "status": "kept",
+   "tests": 4
+  },
+  {
+   "path": "checks/cloud/aws/sqs/queue_encryption_with_cmk.rego",
+   "status": "kept",
+   "tests": 2
+  },
+  {
+   "path": "checks/cloud/aws/ssm/avoid_leaks_via_http.rego",
+   "status": "dropped",
+   "reason": "no test file"
+  },
+  {
+   "path": "checks/cloud/aws/ssm/secret_use_customer_key.rego",
+   "status": "kept",
+   "tests": 3
+  },
+  {
+   "path": "checks/cloud/aws/workspaces/enable_disk_encryption.rego",
+   "status": "kept",
+   "tests": 3
+  }
+ ],
+ "kics": [
+  {
+   "path": "assets/queries/terraform/aws/alb_deletion_protection_disabled",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 3,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/alb_is_not_integrated_with_waf",
+   "status": "dropped",
+   "reason": "findings differ from expected (1 missing, 0 extra)"
+  },
+  {
+   "path": "assets/queries/terraform/aws/alb_listening_on_http",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/alb_not_dropping_invalid_headers",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 5,
+   "expected_findings": 9
+  },
+  {
+   "path": "assets/queries/terraform/aws/amazon_dms_replication_instance_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 2,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/amazon_mq_broker_encryption_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ami_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/ami_shared_with_multiple_accounts",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_access_logging_disabled",
+   "status": "kept",
+   "positive_files": 7,
+   "negative_files": 1,
+   "expected_findings": 13
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_deployment_without_access_log_setting",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_deployment_without_api_gateway_usage_plan_associated",
+   "status": "dropped",
+   "reason": "findings differ from expected (2 missing, 2 extra)"
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_endpoint_config_is_not_private",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_method_does_not_contains_an_api_key",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_method_settings_cache_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_stage_without_api_gateway_usage_plan_associated",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_with_cloudwatch_logging_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 5,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_with_invalid_compression",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_with_open_access",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_without_configured_authorizer",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_without_security_policy",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_without_ssl_certificate",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_without_waf",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 2,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/api_gateway_xray_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/athena_database_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/athena_workgroup_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/aurora_with_disabled_at_rest_encryption",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/authentication_without_mfa",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/auto_scaling_group_with_no_associated_elb",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 4,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/automatic_minor_upgrades_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/autoscaling_groups_supply_tags",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 4,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/aws_eip_not_attached_to_any_instance",
+   "status": "kept",
+   "positive_files": 9,
+   "negative_files": 6,
+   "expected_findings": 9
+  },
+  {
+   "path": "assets/queries/terraform/aws/aws_password_policy_with_unchangeable_passwords",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/batch_job_definition_with_privileged_container_properties",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/block_device_is_not_encrypted",
+   "status": "kept",
+   "positive_files": 9,
+   "negative_files": 4,
+   "expected_findings": 25
+  },
+  {
+   "path": "assets/queries/terraform/aws/ca_certificate_identifier_is_outdated",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 5,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cdn_configuration_is_missing",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/certificate_has_expired",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/certificate_rsa_key_bytes_lower_than_256",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudfront_logging_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudfront_viewer_protocol_policy_allows_http",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudfront_without_minimum_protocol_tls_1.2",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudfront_without_waf",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_log_file_validation_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_log_files_not_encrypted_with_kms",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_log_files_s3_bucket_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 2,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_log_files_s3_bucket_with_logging_disabled",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 3,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_logging_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_multi_region_disabled",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_not_integrated_with_cloudwatch",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudtrail_sns_topic_name_undefined",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_aws_config_configuration_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_aws_organizations_changes_missing_alarm",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_changes_to_nacl_alarm_missing",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_cloudtrail_configuration_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_disabling_or_scheduled_deletion_of_customer_created_cmk_alarm_missing",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_iam_policy_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_log_group_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_logging_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_logs_destination_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_management_console_auth_failed_alarm_missing",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_management_console_sign_in_without_mfa_alarm_missing",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_metrics_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_network_gateways_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_root_account_use_alarm_missing",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_route_table_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_s3_policy_change_alarm_missing",
+   "status": "kept",
+   "positive_files": 5,
+   "negative_files": 1,
+   "expected_findings": 8
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_security_group_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_unauthorized_access_defined_alarm_missing",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_vpc_changes_alarm_missing",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/cloudwatch_without_retention_period_specified",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/cmk_is_unusable",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cmk_rotation_disabled",
+   "status": "kept",
+   "positive_files": 5,
+   "negative_files": 5,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/codebuild_project_encrypted_with_aws_managed_key",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cognito_userpool_without_mfa",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/config_configuration_aggregator_to_all_regions_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/config_rule_for_encrypted_volumes_is_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/cross_account_iam_assume_role_policy_without_external_id_or_mfa",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 2,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/dax_cluster_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/db_instance_storage_not_encrypted",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/db_security_group_has_public_interface",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/db_security_group_open_to_large_scope",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/db_security_group_with_public_scope",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/default_security_groups_with_unrestricted_traffic",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/default_vpc_exists",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/docdb_cluster_encrypted_with_aws_managed_key",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/docdb_cluster_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/docdb_cluster_without_kms",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/docdb_logging_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/dynamodb_table_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/dynamodb_table_point_in_time_recovery_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/dynamodb_vpc_endpoint_without_route_table_association",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ebs_default_encryption_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ebs_volume_encryption_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ebs_volume_snapshot_not_encrypted",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ec2_instance_has_public_ip",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 3,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/ec2_instance_monitoring_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 2,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/ec2_instance_using_api_keys",
+   "status": "kept",
+   "positive_files": 12,
+   "negative_files": 4,
+   "expected_findings": 12
+  },
+  {
+   "path": "assets/queries/terraform/aws/ec2_instance_using_default_security_group",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ec2_instance_using_default_vpc",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ec2_not_ebs_optimized",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 6,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecr_image_tag_not_immutable",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecr_repository_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecr_repository_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecr_repository_without_policy",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecs_cluster_container_insights_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecs_service_admin_role_is_present",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecs_service_without_running_tasks",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecs_services_assigned_with_public_ip_address",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 6,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/ecs_task_definition_network_mode_not_recommended",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/efs_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/efs_volume_with_disabled_transit_encryption",
+   "status": "kept",
+   "positive_files": 7,
+   "negative_files": 2,
+   "expected_findings": 10
+  },
+  {
+   "path": "assets/queries/terraform/aws/efs_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/efs_without_kms",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/eks_cluster_encryption_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/eks_cluster_has_public_access",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/eks_cluster_has_public_access_cidrs",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/eks_cluster_log_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/eks_node_group_remote_access_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticache_nodes_not_created_across_multi_az",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticache_redis_cluster_without_backup",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticache_replication_group_not_encrypted_at_rest",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticache_replication_group_not_encrypted_at_transit",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticache_using_default_port",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticache_without_vpc",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_domain_not_encrypted_node_to_node",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_domain_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_encryption_with_kms_is_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_logs_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_not_encrypted_at_rest",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_with_https_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_without_iam_authentication",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elasticsearch_without_slow_logs",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/elb_access_logging_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/elb_using_insecure_protocols",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/elb_using_weak_ciphers",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/elb_v2_lb_access_log_disabled",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 2,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/emr_without_vpc",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/global_accelerator_flow_logs_disabled",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/glue_data_catalog_encryption_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/glue_security_configuration_encryption_disabled",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/glue_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_glue_UpdateDevEndpoint",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_AddUserToGroup",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_AttachGroupPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_AttachRolePolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_AttachUserPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_CreateAccessKey",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_CreateLoginProfile",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_CreatePolicyVersion",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PassRole_and_cloudformation_CreateStack",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PassRole_and_ec2_RunInstances",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PassRole_and_glue_CreateDevEndpoint",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PassRole_and_lambda_CreateFunction_and_lambda_InvokeFunction",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PutGroupPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PutRolePolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_PutUserPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_SetDefaultPolicyVersion",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_UpdateAssumeRolePolicy_and_sts_AssumeRole",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_iam_UpdateLoginProfile",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/group_with_privilege_escalation_by_actions_lambda_UpdateFunctionCode",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/guardduty_detector_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/hardcoded_aws_access_key",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/hardcoded_aws_access_key_in_lambda",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/http_port_open",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 17
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_access_analyzer_not_enabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_access_key_is_exposed",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_database_auth_not_enabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_db_cluster_auth_not_enabled",
+   "status": "kept",
+   "positive_files": 20,
+   "negative_files": 8,
+   "expected_findings": 20
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_group_without_users",
+   "status": "dropped",
+   "reason": "findings differ from expected (0 missing, 2 extra)"
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_password_without_minimum_length",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_policies_attached_to_user",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_policies_with_full_privileges",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 5,
+   "expected_findings": 12
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_policy_allows_for_data_exfiltration",
+   "status": "kept",
+   "positive_files": 7,
+   "negative_files": 13,
+   "expected_findings": 13
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_policy_grants_assumerole_permission_across_all_services",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_policy_grants_full_permissions",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 4,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_role_allows_all_principals_to_assume",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_role_policy_passrole_allows_all",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_role_with_full_privileges",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_user_policy_without_mfa",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_user_too_many_access_keys",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/iam_user_with_access_to_console",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/instance_uses_metadata_service_IMDSv1",
+   "status": "kept",
+   "positive_files": 10,
+   "negative_files": 6,
+   "expected_findings": 25
+  },
+  {
+   "path": "assets/queries/terraform/aws/instance_with_no_vpc",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/kinesis_not_encrypted_with_kms",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/kinesis_sse_not_configured",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/kms_key_with_full_permissions",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/kms_key_with_no_deletion_window",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_function_with_privileged_role",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_function_without_dead_letter_queue",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_functions_without_x-ray_tracing",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_iam_invokefunction_misconfigured",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 3,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_permission_misconfigured",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_permission_principal_is_wildcard",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/lambda_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/misconfigured_password_policy_expiration",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/missing_cluster_log_types",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/mq_broker_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/mq_broker_logging_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/msk_broker_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 2,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/msk_cluster_encryption_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/msk_cluster_logging_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/neptune_cluster_instance_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/neptune_cluster_with_iam_database_authentication_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/neptune_database_cluster_encryption_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/neptune_logging_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/network_acl_with_unrestricted_access_to_rdp",
+   "status": "kept",
+   "positive_files": 9,
+   "negative_files": 13,
+   "expected_findings": 9
+  },
+  {
+   "path": "assets/queries/terraform/aws/network_acl_with_unrestricted_access_to_ssh",
+   "status": "kept",
+   "positive_files": 9,
+   "negative_files": 13,
+   "expected_findings": 9
+  },
+  {
+   "path": "assets/queries/terraform/aws/no_password_policy_enabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/no_stack_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/password_without_reuse_prevention",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/policy_without_principal",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 4,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/postgres_rds_logging_disabled",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 1,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/public_and_private_ec2_share_role",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/public_lambda_via_api_gateway",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_associated_with_public_subnet",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_cluster_with_backup_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_database_cluster_not_encrypted",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_db_instance_publicly_accessible",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_storage_not_encrypted",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_using_default_port",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_with_backup_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/rds_without_logging",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 3,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/redis_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/redis_not_compliant",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/redshift_cluster_logging_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/redshift_cluster_without_vpc",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/redshift_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/redshift_publicly_accessible",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/redshift_using_default_port",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/remote_desktop_port_open_to_internet",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 17
+  },
+  {
+   "path": "assets/queries/terraform/aws/resource_not_using_tags",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/rest_api_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_glue_UpdateDevEndpoint",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_AddUserToGroup",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_AttachGroupPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_AttachRolePolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_AttachUserPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_CreateAccessKey",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_CreateLoginProfile",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_CreatePolicyVersion",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PassRole_and_cloudformation_CreateStack",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PassRole_and_ec2_RunInstances",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PassRole_and_glue_CreateDevEndpoint",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PassRole_and_lambda_CreateFunction_lambda_InvokeFunction",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PutGroupPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PutRolePolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_PutUserPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_SetDefaultPolicyVersion",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_UpdateAssumeRolePolicy_and_sts_AssumeRole",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_iam_UpdateLoginProfile",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/role_with_privilege_escalation_by_actions_lambda_UpdateFunctionCode",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/root_account_has_active_access_keys",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/route53_record_undefined",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_access_to_any_principal",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_acl_allows_read_or_write_to_all_users",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 3,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_acl_allows_read_to_any_authenticated_user",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 3,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_acl_grants_write_acp_permission",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_allows_delete_action_from_all_principals",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 3,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_allows_get_action_from_all_principals",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_allows_list_action_from_all_principals",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 2,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_allows_public_acl",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_allows_put_action_from_all_principals",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 2,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_logging_disabled",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 4,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_notifications_disabled",
+   "status": "kept",
+   "positive_files": 12,
+   "negative_files": 6,
+   "expected_findings": 12
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_object_level_cloudtrail_logging_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_object_not_encrypted",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_policy_accepts_http_requests",
+   "status": "kept",
+   "positive_files": 5,
+   "negative_files": 8,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_public_acl_overridden_by_public_access_block",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 3,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_with_all_permissions",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_with_public_policy",
+   "status": "kept",
+   "positive_files": 10,
+   "negative_files": 5,
+   "expected_findings": 10
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_with_unsecured_cors_rule",
+   "status": "kept",
+   "positive_files": 5,
+   "negative_files": 3,
+   "expected_findings": 5
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_without_enabled_mfa_delete",
+   "status": "kept",
+   "positive_files": 8,
+   "negative_files": 7,
+   "expected_findings": 10
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_without_ignore_public_acl",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_without_restriction_of_public_bucket",
+   "status": "dropped",
+   "reason": "2 findings in negative files"
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_bucket_without_versioning",
+   "status": "kept",
+   "positive_files": 8,
+   "negative_files": 3,
+   "expected_findings": 8
+  },
+  {
+   "path": "assets/queries/terraform/aws/s3_static_website_host_enabled",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 3,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/sagemaker_endpoint_configuration_encryption_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/sagemaker_notebook_instance_without_kms",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/secrets_manager_with_vulnerable_policy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/secretsmanager_secret_encrypted_with_aws_managed_key",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/secretsmanager_secret_without_kms",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/secure_ciphers_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 2,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/security_group_rules_without_description",
+   "status": "kept",
+   "positive_files": 5,
+   "negative_files": 5,
+   "expected_findings": 18
+  },
+  {
+   "path": "assets/queries/terraform/aws/security_group_with_unrestricted_access_to_ssh",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 17
+  },
+  {
+   "path": "assets/queries/terraform/aws/security_group_without_description",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/security_groups_not_used",
+   "status": "kept",
+   "positive_files": 8,
+   "negative_files": 13,
+   "expected_findings": 8
+  },
+  {
+   "path": "assets/queries/terraform/aws/sensitive_port_is_exposed_to_entire_network",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 40
+  },
+  {
+   "path": "assets/queries/terraform/aws/sensitive_port_is_exposed_to_small_public_network",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 40
+  },
+  {
+   "path": "assets/queries/terraform/aws/sensitive_port_is_exposed_to_wide_private_network",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 40
+  },
+  {
+   "path": "assets/queries/terraform/aws/service_control_policies_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/ses_policy_with_allowed_iam_actions",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/shield_advanced_not_in_use",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sns_topic_encrypted_with_aws_managed_key",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sns_topic_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 7,
+   "negative_files": 8,
+   "expected_findings": 10
+  },
+  {
+   "path": "assets/queries/terraform/aws/sns_topic_not_encrypted",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sns_topic_publicity_has_allow_and_not_action_simultaneously",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sql_analysis_services_port_2383_is_publicly_accessible",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 17
+  },
+  {
+   "path": "assets/queries/terraform/aws/sqs_policy_allows_all_actions",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sqs_policy_with_public_access",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/sqs_queue_exposed",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sqs_vpc_endpoint_without_dns_resolution",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 2,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sqs_with_sse_disabled",
+   "status": "kept",
+   "positive_files": 7,
+   "negative_files": 3,
+   "expected_findings": 7
+  },
+  {
+   "path": "assets/queries/terraform/aws/ssm_session_transit_encryption_disabled",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sso_permission_with_inadequate_user_session_duration",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/sso_policy_with_full_priveleges",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/sso_policy_with_full_priveleges_copy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/stack_notifications_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/stack_retention_disabled",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/stack_without_template",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/tags_not_copied_to_rds_cluster_snapshot",
+   "status": "kept",
+   "positive_files": 6,
+   "negative_files": 3,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/unknown_port_exposed_to_internet",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 17
+  },
+  {
+   "path": "assets/queries/terraform/aws/unrestricted_security_group_ingress",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 18
+  },
+  {
+   "path": "assets/queries/terraform/aws/unscanned_ecr_image",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 2
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_data_contains_encoded_private_key",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 5,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_glue_UpdateDevEndpoint",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_AddUserToGroup",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_AttachGroupPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_AttachRolePolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_AttachUserPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_CreateAccessKey",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_CreateLoginProfile",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_CreatePolicyVersion",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PassRole_and_cloudformation_CreateStack",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PassRole_and_ec2_RunInstances",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PassRole_and_glue_CreateDevEndpoint",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PassRole_and_lambda_CreateFunction_and_lambda_InvokeFunction",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PutGroupPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PutRolePolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_PutUserPolicy",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_SetDefaultPolicyVersion",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_UpdateAssumeRolePolicy_and_sts_AssumeRole",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_iam_UpdateLoginProfile",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/user_with_privilege_escalation_by_actions_lambda_UpdateFunctionCode",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/vpc_default_security_group_accepts_all_traffic",
+   "status": "kept",
+   "positive_files": 2,
+   "negative_files": 1,
+   "expected_findings": 6
+  },
+  {
+   "path": "assets/queries/terraform/aws/vpc_flowlogs_disabled",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 2,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/vpc_peering_route_table_with_unrestricted_cidr",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 4,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/vpc_subnet_assigns_public_ip",
+   "status": "kept",
+   "positive_files": 3,
+   "negative_files": 3,
+   "expected_findings": 3
+  },
+  {
+   "path": "assets/queries/terraform/aws/vpc_without_network_firewall",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 1
+  },
+  {
+   "path": "assets/queries/terraform/aws/vulnerable_default_ssl_certificate",
+   "status": "kept",
+   "positive_files": 1,
+   "negative_files": 1,
+   "expected_findings": 4
+  },
+  {
+   "path": "assets/queries/terraform/aws/workspaces_workspace_volume_not_encrypted",
+   "status": "kept",
+   "positive_files": 4,
+   "negative_files": 1,
+   "expected_findings": 6
+  }
+ ]
+}

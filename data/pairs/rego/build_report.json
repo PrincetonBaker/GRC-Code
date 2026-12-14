@@ -1,0 +1,137 @@
+{
+ "verified_sources": {
+  "trivy": {
+   "total": 175,
+   "kept": 155,
+   "dropped": {
+    "deprecated upstream": 2,
+    "no test file": 18
+   }
+  },
+  "kics": {
+   "total": 340,
+   "kept": 336,
+   "dropped": {
+    "findings differ from expected (N missing, N extra)": 3,
+    "N findings in negative files": 1
+   }
+  }
+ },
+ "checks_used": 491,
+ "pairs": {
+  "total": 2409,
+  "train": 2171,
+  "test": 238
+ },
+ "pairs_by_variant": {
+  "train": {
+   "control": 429,
+   "plain": 433,
+   "resource": 432,
+   "tests": 434,
+   "mapping": 443
+  },
+  "test": {
+   "control": 46,
+   "plain": 48,
+   "resource": 48,
+   "tests": 48,
+   "mapping": 48
+  }
+ },
+ "held_out_services": [
+  "cloudwatch",
+  "ecs",
+  "elb",
+  "globalaccelerator",
+  "msk"
+ ],
+ "mapping": {
+  "distinct_controls": 32,
+  "top": [
+   [
+    "SC-7",
+    100
+   ],
+   [
+    "SC-28",
+    83
+   ],
+   [
+    "AC-6",
+    77
+   ],
+   [
+    "AC-3",
+    74
+   ],
+   [
+    "AU-2",
+    68
+   ],
+   [
+    "AU-12",
+    68
+   ],
+   [
+    "SI-4",
+    46
+   ],
+   [
+    "AU-6",
+    42
+   ],
+   [
+    "SC-8",
+    40
+   ],
+   [
+    "SC-8(1)",
+    40
+   ],
+   [
+    "CM-6",
+    37
+   ],
+   [
+    "SC-12",
+    27
+   ],
+   [
+    "CM-8",
+    15
+   ],
+   [
+    "SC-13",
+    15
+   ],
+   [
+    "CP-9",
+    14
+   ]
+  ]
+ },
+ "notes": {
+  "mapping confidence medium": 429,
+  "mapping confidence low": 62,
+  "kics test files left out of answers for length": 180,
+  "dropped: control pair over 4096 tokens": 9,
+  "dropped: plain pair over 4096 tokens": 2,
+  "dropped: resource pair over 4096 tokens": 3,
+  "dropped: tests pair over 4096 tokens": 1,
+  "dropped: control answer failed its own tests: no expected results": 4,
+  "dropped: plain answer failed its own tests: no expected results": 5,
+  "dropped: resource answer failed its own tests: no expected results": 5,
+  "dropped: tests answer failed its own tests: no expected results": 5,
+  "dropped: control answer failed its own tests: findings differ from expected (1 missing, 0 extra)": 1,
+  "dropped: plain answer failed its own tests: findings differ from expected (1 missing, 0 extra)": 1,
+  "dropped: resource answer failed its own tests: findings differ from expected (1 missing, 0 extra)": 1,
+  "dropped: tests answer failed its own tests: findings differ from expected (1 missing, 0 extra)": 1,
+  "dropped: control answer failed its own tests: findings differ from expected (2 missing, 0 extra)": 2,
+  "dropped: plain answer failed its own tests: findings differ from expected (2 missing, 0 extra)": 2,
+  "dropped: resource answer failed its own tests: findings differ from expected (2 missing, 0 extra)": 2,
+  "dropped: tests answer failed its own tests: findings differ from expected (2 missing, 0 extra)": 2,
+  "answers run before keeping": 1949
+ },
+ "seed": 20261214
+}

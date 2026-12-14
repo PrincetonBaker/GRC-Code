@@ -1,12 +1,15 @@
 # grc-coder
 
-GRC-Coder is a small language model (Qwen3.5-4B, fine-tuned with QLoRA) that
+GRC-Coder is a small language model (Qwen3.5-4B, fine-tuned with LoRA) that
 turns a control requirement into compliance as code, a test for that code, and a
 NIST 800-53 Rev 5 mapping. Every answer has to pass a test harness before it
 counts, in training and in evaluation.
 
-This repo is at v0.1, weeks 1 to 2 of the plan: the data pipeline and the test
-harnesses. Training, evaluation and the demo app come next.
+This repo is at v0.1: the data pipeline, the test harnesses, and the first
+training set (2,409 Rego pairs, every one passing its own tests) with a Colab
+notebook to train on it. See [`train/`](train/README.md) and
+[`data/pairs/rego/`](data/pairs/rego/README.md). Evaluation and the demo app
+come next.
 
 ## Output types
 

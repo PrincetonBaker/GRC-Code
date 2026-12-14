@@ -22,4 +22,4 @@ test:
 	$(PY) -m pytest -q
 
 lint:
-	ruff check harness scripts tests
+	ruff check harness scripts tests train

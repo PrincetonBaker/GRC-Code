@@ -12,5 +12,8 @@ extend-exclude = ["data/raw"]
 [tool.ruff.lint]
 select = ["E", "F", "W", "B", "UP"]
 
+[tool.ruff.lint.per-file-ignores]
+"train/control_map.py" = ["E501"]  # regex tables read better unwrapped
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

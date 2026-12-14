@@ -52,6 +52,7 @@ sources:
     ref: main
     paths:
       - checks/cloud/aws
+      - lib            # shared Rego helpers the checks and their tests import
     license_file: LICENSE
     license: MIT
     license_markers: ["Permission is hereby granted, free of charge"]
@@ -62,6 +63,7 @@ sources:
     ref: master
     paths:
       - assets/queries/terraform/aws
+      - assets/libraries   # common.rego and terraform.rego the queries import
     license_file: LICENSE
     license: Apache-2.0
     license_markers: ["Apache License", "Version 2.0"]
