@@ -46,7 +46,7 @@ jobs:
         run: python -m pytest -q
       - name: Harness results
         if: always()
-        run: python -m harness validate-all samples -v --json results-linux.json
+        run: python -m harness validate-all samples -v --self-test --json results-linux.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
