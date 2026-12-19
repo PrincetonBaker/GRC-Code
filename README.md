@@ -97,5 +97,7 @@ app/        week 7 and later
 
 ## License
 
-Code in this repo: to be chosen before the first release. Data keeps the license
-of its source; see `data/licenses/`.
+Code in this repo is licensed under the [Apache License 2.0](LICENSE).
+
+Data keeps the license of its source; see `data/licenses/` and the table above.
+`train/tools/trivy-opa/main.go` follows trivy-checks' `cmd/opa` (MIT).
