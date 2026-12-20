@@ -11,6 +11,10 @@ notebook to train on it. See [`train/`](train/README.md) and
 [`data/pairs/rego/`](data/pairs/rego/README.md). Evaluation and the demo app
 come next.
 
+## Why I built this
+
+I'm building small, private security models that run on a normal laptop, without 64 GB of RAM, a hosted service or any extra setup. GRC-Code is the first one. Policies, configs and audit evidence are sensitive, so a model that runs locally keeps that data on your own machine. It's also where I think security engineering is heading.
+
 ## Output types
 
 | Type | What the model writes | What the harness checks |
