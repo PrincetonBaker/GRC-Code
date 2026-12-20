@@ -1,0 +1,311 @@
+{
+ "code_pass_rate": 0.0,
+ "code": {
+  "kics/control": {
+   "fail": 4,
+   "pass_rate": 0.0
+  },
+  "kics/plain": {
+   "fail": 3,
+   "pass_rate": 0.0
+  },
+  "kics/resource": {
+   "fail": 5,
+   "pass_rate": 0.0
+  },
+  "kics/tests": {
+   "fail": 5,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/control": {
+   "fail": 2,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/plain": {
+   "fail": 3,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/resource": {
+   "fail": 1,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/tests": {
+   "fail": 1,
+   "pass_rate": 0.0
+  }
+ },
+ "mapping": {
+  "control": {
+   "precision": 0.75,
+   "recall": 0.611,
+   "f1": 0.673,
+   "n": 6
+  },
+  "mapping": {
+   "precision": 0.125,
+   "recall": 0.222,
+   "f1": 0.16,
+   "n": 6
+  },
+  "plain": {
+   "precision": 0.181,
+   "recall": 0.208,
+   "f1": 0.193,
+   "n": 6
+  },
+  "resource": {
+   "precision": 0.208,
+   "recall": 0.292,
+   "f1": 0.243,
+   "n": 6
+  }
+ },
+ "failures": [
+  {
+   "line": 1,
+   "variant": "control",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 3,
+   "variant": "plain",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 0.5,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 4,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.3333333333333333,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 5,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  },
+  {
+   "line": 6,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.5,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 8,
+   "variant": "plain",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 0.3333333333333333,
+    "recall": 0.25
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 9,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 10,
+   "variant": "tests",
+   "source": "trivy-checks",
+   "mapping": null,
+   "pass": false,
+   "why": "no policy_test.rego"
+  },
+  {
+   "line": 11,
+   "variant": "control",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 13,
+   "variant": "plain",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 0.25,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 14,
+   "variant": "resource",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 15,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  },
+  {
+   "line": 16,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 18,
+   "variant": "plain",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 19,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.3333333333333333,
+    "recall": 0.25
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 20,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  },
+  {
+   "line": 21,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.3333333333333333,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 23,
+   "variant": "plain",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 24,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.25,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 25,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  },
+  {
+   "line": 26,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 28,
+   "variant": "plain",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 29,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.3333333333333333,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "no query.rego"
+  },
+  {
+   "line": 30,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  }
+ ]
+}

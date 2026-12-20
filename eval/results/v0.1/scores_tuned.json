@@ -1,0 +1,311 @@
+{
+ "code_pass_rate": 0.0,
+ "code": {
+  "kics/control": {
+   "fail": 4,
+   "pass_rate": 0.0
+  },
+  "kics/plain": {
+   "fail": 3,
+   "pass_rate": 0.0
+  },
+  "kics/resource": {
+   "fail": 5,
+   "pass_rate": 0.0
+  },
+  "kics/tests": {
+   "fail": 5,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/control": {
+   "fail": 2,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/plain": {
+   "fail": 3,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/resource": {
+   "fail": 1,
+   "pass_rate": 0.0
+  },
+  "trivy-checks/tests": {
+   "fail": 1,
+   "pass_rate": 0.0
+  }
+ },
+ "mapping": {
+  "control": {
+   "precision": 1.0,
+   "recall": 0.889,
+   "f1": 0.941,
+   "n": 6
+  },
+  "mapping": {
+   "precision": 0.444,
+   "recall": 0.444,
+   "f1": 0.444,
+   "n": 6
+  },
+  "plain": {
+   "precision": 0.722,
+   "recall": 0.514,
+   "f1": 0.6,
+   "n": 6
+  },
+  "resource": {
+   "precision": 0.278,
+   "recall": 0.333,
+   "f1": 0.303,
+   "n": 6
+  }
+ },
+ "failures": [
+  {
+   "line": 1,
+   "variant": "control",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "2 of 2 tests failed"
+  },
+  {
+   "line": 3,
+   "variant": "plain",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "1 of 2 tests failed"
+  },
+  {
+   "line": 4,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "1 findings in negative files"
+  },
+  {
+   "line": 5,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  },
+  {
+   "line": 6,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "2 findings in negative files"
+  },
+  {
+   "line": 8,
+   "variant": "plain",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 0.25
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 9,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "1 findings in negative files"
+  },
+  {
+   "line": 10,
+   "variant": "tests",
+   "source": "trivy-checks",
+   "mapping": null,
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 11,
+   "variant": "control",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "6 of 6 tests failed"
+  },
+  {
+   "line": 13,
+   "variant": "plain",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 0.5
+   },
+   "pass": false,
+   "why": "3 of 3 tests failed"
+  },
+  {
+   "line": 14,
+   "variant": "resource",
+   "source": "trivy-checks",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "no tests ran"
+  },
+  {
+   "line": 15,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "1 findings in negative files"
+  },
+  {
+   "line": 16,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "findings differ from expected (2 missing, 0 extra)"
+  },
+  {
+   "line": 18,
+   "variant": "plain",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.3333333333333333,
+    "recall": 0.3333333333333333
+   },
+   "pass": false,
+   "why": "findings differ from expected (4 missing, 0 extra)"
+  },
+  {
+   "line": 19,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "2 findings in negative files"
+  },
+  {
+   "line": 20,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "1 findings in negative files"
+  },
+  {
+   "line": 21,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "1 findings in negative files"
+  },
+  {
+   "line": 23,
+   "variant": "plain",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "2 findings in negative files"
+  },
+  {
+   "line": 24,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.6666666666666666,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "findings differ from expected (3 missing, 0 extra)"
+  },
+  {
+   "line": 25,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "no positive .tf"
+  },
+  {
+   "line": 26,
+   "variant": "control",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 0.3333333333333333
+   },
+   "pass": false,
+   "why": "2 findings in negative files"
+  },
+  {
+   "line": 28,
+   "variant": "plain",
+   "source": "kics",
+   "mapping": {
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "pass": false,
+   "why": "findings differ from expected (2 missing, 0 extra)"
+  },
+  {
+   "line": 29,
+   "variant": "resource",
+   "source": "kics",
+   "mapping": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "pass": false,
+   "why": "findings differ from expected (8 missing, 0 extra)"
+  },
+  {
+   "line": 30,
+   "variant": "tests",
+   "source": "kics",
+   "mapping": null,
+   "pass": false,
+   "why": "findings differ from expected (1 missing, 1 extra)"
+  }
+ ]
+}
