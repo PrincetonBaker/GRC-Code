@@ -95,6 +95,42 @@ eval/       week 6
 app/        week 7 and later
 ```
 
+## Roadmap
+
+What comes next, in order, with no dates. Each phase starts when the one before it meets its exit check.
+
+**Where it stands:** 2,409 tested Rego pairs (2,171 train, 238 test), six test harnesses, and v0.1 trained (a LoRA on Qwen3.5-4B, 1 epoch on a free Colab T4). Against the base model, v0.1 raised control mapping F1 from 0.67 to 0.94 when a control is named. Code tests passed 0 of 24 for both, because the model guesses Trivy input field paths and result messages. Details in [eval/results/v0.1](eval/results/v0.1).
+
+### Phase 1: Make the code pass (v0.2)
+- Put the Trivy input field paths and the expected result message in each prompt.
+- Spot-check the 62 low-confidence control mappings in `mapping_review.csv`.
+- Rebuild the pairs and retrain with the same notebook settings.
+- **Exit check:** v0.2 passes more held-out code tests than the base model on the full 238-pair test set.
+
+### Phase 2: Make it reliable
+- Run the model inside an agent loop that retries with the test errors attached, and score with and without retries.
+- Try a second epoch and a Gemma base to compare against Qwen.
+- Grow the eval past 30 prompts so one answer doesn't swing the score.
+- **Exit check:** a clear pass rate on the full test set that holds across two runs.
+
+### Phase 3: Widen what it writes
+- Add more output types from the existing data pulls: KICS queries for Terraform, Checkov checks and Sentinel policies.
+- Add NIST 800-171 mapping alongside 800-53.
+- **Exit check:** each new output type has its own harness and beats the base model.
+
+### Phase 4: Ship the model
+- Settle the name.
+- Check the Qwen base license terms, then publish the adapter and a GGUF build on Hugging Face with a model card and the scores.
+- **Exit check:** anyone can pull the model and reproduce the published scores.
+
+### Phase 5: The local app
+- One Go binary with embedded OPA that tests every answer before showing it.
+- Model served through Ollama, with llama-server as the fallback.
+- Releases built with GoReleaser for Linux, Mac and Windows.
+- **Exit check:** a fresh machine goes from download to a tested policy in a few commands.
+
+Scores for every version go in `eval/results`.
+
 ## License
 
 Code in this repo is licensed under the [Apache License 2.0](LICENSE).
